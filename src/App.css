@@ -1,0 +1,139 @@
+/* Global Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #333;
+}
+
+.dashboard {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.dashboard h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d3436;
+}
+
+.dashboard input {
+  margin-bottom: 25px;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Category Card */
+.category {
+  background: #fff;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.category:hover {
+  transform: translateY(-3px);
+}
+
+.category h2 {
+  margin: 0 0 15px;
+  color: #0984e3;
+  font-size: 20px;
+}
+
+/* Widgets Grid */
+.widgets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.widget {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.widget:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: rgba(255,255,255,0.3);
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 50%;
+  padding: 4px;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: rgba(255, 0, 0, 0.6);
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 350px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.modal input,
+.modal select,
+.modal button {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.modal button {
+  background: #0984e3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.modal button:hover {
+  background: #0652dd;
+}
